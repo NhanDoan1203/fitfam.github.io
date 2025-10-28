@@ -1,0 +1,40 @@
+                    <p>• Advanced Scheduling</p>
+                    <p style="color: #FFFFFF; font-weight: bold;">$4.99/month</p>
+                    <button onclick="alert('Upgraded!')">Upgrade</button>
+                </div>
+                <div class="card" style="width: 45%;">
+                    <h2>🏆 Elite Gymer Squad</h2>
+                    <p>• Unlimited Matches (1000+ gymers globally)</p>
+                    <p>• VIP Status</p>
+                    <p>• Partner Perks (e.g., gym discounts)</p>
+                    <p style="color: #FFFFFF; font-weight: bold;">$9.99/month</p>
+                    <button onclick="alert('Pro Activated!')">Go Pro</button>
+                </div>
+            </div>
+            <p style="text-align: center; font-size: 12px; color: #CCCCCC;">Cancel anytime. No hidden fees.</p>
+        </div>
+        <!-- Bottom Tabs (Adjusted to fit better) -->
+        <div class="tabs">
+            <button class="tab-button active" onclick="showPage('home')">Home</button>
+            <button class="tab-button" onclick="showPage('calendar')">Calendar</button>
+            <button class="tab-button" onclick="showPage('login')">Login</button>
+            <button class="tab-button" onclick="showPage('subscription')">Subscription</button>
+        </div>
+    </div>
+    <script>
+        function showPage(pageId) {
+            // Hide all pages
+            const pages = document.querySelectorAll('.page');
+            pages.forEach(page => page.classList.remove('active'));
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Update tab active state
+            const tabs = document.querySelectorAll('.tab-button');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
